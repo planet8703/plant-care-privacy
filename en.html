@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pureut Privacy Policy</title>
+<!-- 앱 데이터(src/data/privacyPolicy.ts)로 만든 페이지. 손으로 고치지 말고 데이터를 고친 뒤 npm run privacy:html -->
 <style>
   :root { --bg: #ffffff; --fg: #1b1f1c; --muted: #5b665e; --accent: #2e7d32; --line: #e3e8e4; }
   @media (prefers-color-scheme: dark) {
@@ -24,62 +25,120 @@
 </head>
 <body>
 <main>
-  <p style="text-align:right;font-size:14px"><a href="./">한국어</a></p>
   <h1>🌿 Pureut Privacy Policy</h1>
-  <p class="muted">Effective date: November 1, 2026</p>
-  <p>Sodam Sky Labs ("we") makes and provides the plant care app Pureut (푸릇, "the app").
-  This policy explains what information the app handles and where it is stored.</p>
+  <p class="muted">Effective date: December 2, 2026</p>
+
+  <p>Sodam Sky Labs (&quot;we&quot;) makes and provides the plant care app Pureut (푸릇, &quot;the app&quot;). This policy explains what information the app handles and where it is stored.</p>
 
   <h2>1. Personal information we collect</h2>
-  <p>The app does not collect any personal information.</p>
+  <p>You can use the app without signing up. Even without signing in, the app handles the information needed for the AI features, ads, app usage data and payments described in section 2.</p>
+  <p>Only if you sign in with a Google account to use &quot;Grow together &amp; backup&quot; do we handle the information below.</p>
   <ul>
-    <li>There is no sign-up or login.</li>
-    <li>The app has no server and does not send anything you enter to us or anyone else.</li>
-    <li>The app does not use ads, analytics tools or location data.</li>
+    <li>Google account information: name, email address, profile photo link and account ID (received from Google when you sign in)</li>
+    <li>Grow together (shared place): the name and type (home, office or group) of the shared place, the member list (account IDs), each person's name in the place, the names, watering and fertilizing intervals, cover photos (one photo resized so the long side is 1024 pixels) and care logs of the plants you grow together and who logged them and when, and invite codes with when they were made and how many times they were used. People in the same place can see these, and someone with an invite code can see the place's name and type and the inviter's name before joining</li>
+    <li>Grow together news notifications: while you are in a shared place, this device's notification address (push token), used to let this device know when someone else logs care. Other people can't see it</li>
+    <li>Care log backup: plant names and nicknames, watering and fertilizing intervals, care and status logs, notes and app settings. With automatic backup on, it is uploaded when it changes (at most every 30 minutes)</li>
+    <li>Plant cover photos: one cover photo per plant (resized so the long side is 1024 pixels). It is uploaded only when the cover photo changes; album and status log photos are never uploaded</li>
+    <li>Backup summary: when the backup was made, the app version and the number of plants and logs</li>
   </ul>
+  <p>Purpose: identifying the signed-in user, Grow together (caring for the same plants with family, coworkers or others), and backing up care logs and plant cover photos and restoring them on a new device.</p>
+  <p>AI features, ads, app usage data and payments, which work with or without signing in, are described in section 2. The app does not use location data (GPS).</p>
 
-  <h2>2. Information stored only on your device</h2>
-  <p>What you enter while using the app is stored only on your device (in the app's private storage). We cannot see it.</p>
+  <h2>2. AI features, ads, app usage data and payments</h2>
+  <p>With or without signing in, the app handles the information below when you use these features or the app.</p>
+  <ul>
+    <li>AI photo checkup and AI plant ID: the photos you pick (shrunk to a JPEG whose long side is 1000 pixels — information inside the photo, such as where it was taken, is removed) and the question text (for a checkup, the plant's name and scientific name — exactly as typed if you typed the name — and the current month). Nicknames, care logs and notes are not sent. They are sent only when you tap a button to ask the AI, and the app asks for your consent the first time. We never store the photos on our server. When you check one of your own plants, one of the photos and the AI's one-line summary are saved to that plant's history on your device, and if you start a treatment from the result, what the AI wrote (likely causes, steps and things to check) is saved in that clinic record too (all of it is included in your automatic backup with your other records, if you use it). The result text (the AI's summary, causes and steps) is also kept in the clinic's AI check history on your device — the latest 30, even for a plant that is not yours (for those, only the text is kept, not the photos) — so you can read it again. AI plant ID likewise keeps the photo you used (one shrunk copy) and the AI's candidates in the AI ID history on your device — the latest 30. These histories are never sent to our server, are not included in Pureut's backups (account backup or backup files), and each entry can be deleted.</li>
+    <li>App usage data (analytics): usage such as when you first opened the app, time spent and screens viewed; device type, operating system, app version, country and language; and a number created for each installation (app instance ID). The advertising ID is not used for analytics, and names, email addresses, plant logs and photos are never sent. You can turn this off in Settings › Share app usage.</li>
+    <li>Ads: an ad is loaded only when you tap &quot;Watch an ad for 3 more&quot; (AI checkup) or &quot;Watch an ad for 1 AI ID&quot; (AI plant ID) after using up the free AI. Google AdMob, which shows the ad, then handles device identifiers such as the advertising ID and app set ID, your IP address (which may be used to estimate your general location), what you viewed and tapped, and app and ad performance information. We do not request personalized ads.</li>
+    <li>Payments (Pureut Plus): payments are handled by Google Play, and we never receive payment details such as card numbers. The app gets your subscription status (product and purchase confirmation) from Google Play and checks it only on your device; it is not sent to our server.</li>
+    <li>App check and remote settings: to confirm that AI requests come from Pureut installed from the Play Store, the app sends the Google Play Integrity result, and to receive app settings such as the AI model name, it sends the installation number (Firebase installation ID), country, language and OS version to Google (Firebase).</li>
+  </ul>
+  <p>Purpose: finding plant names and checking plant health from photos, improving the app and finding errors (usage data), rewarded ads that give more free AI uses, checking Pureut Plus subscriptions, and preventing abuse of the app.</p>
+
+  <h2>3. Information stored on your device</h2>
+  <p>What you enter while using the app is stored on your device (in the app's private storage). If you do not sign in, it never leaves your device; if you sign in and use backup, everything except album and status log photos is also stored on the server as described in section 1.</p>
   <ul>
     <li>Plant names, watering and fertilizing intervals, reminder times, growing conditions and notes</li>
     <li>Watering and fertilizing history, plant status entries</li>
     <li>Plant photos you take or pick (kept as copies in the app's folder)</li>
   </ul>
   <p>Deleting the app removes this information from your device.</p>
-  <p>If device backup is turned on, your phone's operating system may include the app's data in a backup to <strong>your own account</strong> (Android: Google account backup, iPhone: iCloud Backup). That backup is handled by your phone's operating system and we cannot see it. Reinstalling the app with the same account may bring your records back. You can turn device backup off in your phone's settings.</p>
+  <p>If device backup is turned on, your phone's operating system may include the app's data in a backup to your own account (Android: Google account backup, iPhone: iCloud Backup). That backup is handled by your phone's operating system and we cannot see it. Reinstalling the app with the same account may bring your records back. You can turn device backup off in your phone's settings.</p>
+  <p>Album and status log photos are never uploaded to the server, even when you are signed in (plant cover photos are backed up as described in section 1).</p>
+  <p>AI checkup results (one of the photos, what the AI wrote and the model name), the clinic's AI check history (latest 30), today's AI use count and your Pureut Plus subscription status are also stored on your device.</p>
 
-  <h2>3. Permissions the app uses</h2>
+  <h2>4. Permissions the app uses</h2>
   <table>
     <tr><th>Permission</th><th>Used for</th></tr>
-    <tr><td>Camera</td><td>Only when you take a plant photo. Photos stay on your device.</td></tr>
+    <tr><td>Camera</td><td>Only when you take a plant photo. Photos stay on your device and are sent, shrunk, only when you ask the AI as described in section 2.</td></tr>
     <tr><td>Photo picker</td><td>Choosing plant photos from your gallery with the system photo picker. Only the photos you pick are passed to the app; it does not read your whole gallery. The app reads the date each photo was taken to sort them by date and does not use location data.</td></tr>
     <tr><td>Photos / storage (save)</td><td>Saving plant card images or photos from a plant's photo album to your gallery. On Android 12 and below the app may ask for storage write permission.</td></tr>
     <tr><td>Notifications</td><td>Reminders for watering and fertilizing days. Reminders are scheduled on your device and never go through an outside server.</td></tr>
+    <tr><td>Advertising ID</td><td>Read by the ads SDK when you watch a rewarded ad. You can reset or delete it in your phone's Settings › Privacy (or Google) › Ads.</td></tr>
+    <tr><td>Payments (Google Play Billing)</td><td>Buying a Pureut Plus subscription and checking its status.</td></tr>
   </table>
   <p>You can turn permissions off at any time in your phone's Settings › Apps › Pureut › Permissions. Everything else keeps working without them.</p>
 
-  <h2>4. Information you export yourself</h2>
+  <h2>5. Information you export yourself</h2>
   <ul>
-    <li><strong>Backup file:</strong> tapping "Create backup" makes a file with your plants, history, photos and app settings (season start months, rain spots, trips and the like) and hands it to the app you choose (for example, Google Drive or a messenger).</li>
-    <li><strong>Sharing a plant card:</strong> tapping "Share" hands the card image to the app you choose.</li>
-    <li><strong>Log spreadsheet (CSV):</strong> tapping "Export as spreadsheet" hands a file with your care and status logs to the app you choose.</li>
-    <li><strong>Shop and map search:</strong> tapping a shop button in the Plant mart opens a shopping service (Naver Shopping, Coupang) with the plant's name as the search term, and the nearby nurseries button searches a map service for garden centres. Only the search term is passed on, and the service that opens follows its own privacy policy.</li>
+    <li>Backup file: tapping &quot;Create backup&quot; makes a file with your plants, history, photos and app settings (season start months, rain spots, trips and the like) and hands it to the app you choose (for example, Google Drive or a messenger).</li>
+    <li>Sharing a plant card: tapping &quot;Share&quot; hands the card image to the app you choose.</li>
+    <li>Log spreadsheet (CSV): tapping &quot;Export as spreadsheet&quot; hands a file with your care and status logs to the app you choose.</li>
+    <li>Shop and map search: tapping a shop button in the Plant mart opens a shopping service (Naver Shopping, Coupang) with the plant's name as the search term, and the nearby nurseries button searches a map service for garden centres. Only the search term is passed on, and the service that opens follows its own privacy policy.</li>
+    <li>Ask your own AI app and Google Images: the app hands the question text to the app you choose (for example ChatGPT, Gemini or Claude), or opens a Google Images search for a plant name the AI found. Only that text or search term is passed on, and you attach any photo yourself.</li>
   </ul>
   <p>Files you export follow the privacy policy of the app or service you chose. We never receive or see them.</p>
 
-  <h2>5. Sharing with third parties and processors</h2>
-  <p>Because we collect no personal information, we do not share it with or entrust it to anyone.</p>
+  <h2>6. Retention and deletion</h2>
+  <ul>
+    <li>Your Google account information and log backups are kept until you delete your account. Tapping the account button at the top right of Settings › Delete account deletes your server data right away (for Grow together, see below).</li>
+    <li>Only the 7 most recent log backups are kept; older ones are deleted automatically when a new backup is uploaded, along with any plant cover photos that no remaining backup uses.</li>
+    <li>Grow together: when you leave a shared place or are removed, you are taken off its member list and your name in it right away. When the person who created the place deletes it or their account, all of the place's information is deleted. An invite code can't be used 7 days after it was made, and it is deleted when a new code is made, the invite is stopped or the place is deleted.</li>
+    <li>Logs of plants you grow together keep the account ID of the person who made them and stay with the place after that person leaves. Deleting your account also deletes all the logs you made.</li>
+    <li>Plants you added to a place someone else created, and their cover photos, stay as that place's plants so its members can keep caring for them after you delete your account. They keep the account IDs of the person who added and last changed them, and are all deleted when the place's creator deletes the place.</li>
+    <li>The notification address (push token) is deleted as soon as you leave the shared place, sign out or delete your account.</li>
+    <li>Photos and questions sent to the AI: we do not keep them. Under its paid-service terms, Google does not use them to improve its products or train AI, and logs them only for a limited period to prevent prohibited use and meet legal obligations.</li>
+    <li>App usage data is kept in Google Analytics for 2 months and then deleted automatically.</li>
+    <li>Information from watching ads and payment information is kept under the privacy policies of Google (AdMob and Google Play).</li>
+    <li>Signing out or deleting the app does not delete your server data. You can request account deletion by email even without the app (section 8).</li>
+  </ul>
 
-  <h2>6. Children's privacy</h2>
-  <p>The app collects no one's personal information, including that of children under 14 (or the age set by your local law).</p>
+  <h2>7. Processors and international transfer</h2>
+  <p>We do not sell or give your personal information to anyone. The only exception is that, with Grow together, the shared place information in section 1 is visible to the people in the place you create or join. Sign-in and server storage are entrusted to the company below.</p>
+  <ul>
+    <li>Processor: Google LLC (Firebase) — sign-in (Firebase Authentication), shared place and log backup storage (Cloud Firestore, Seoul asia-northeast3), and sending Grow together news notifications (Cloud Functions and Firebase Cloud Messaging)</li>
+    <li>International transfer: when you sign in, your Google account information (name, email address, profile photo link and account ID) is sent over the internet to and processed and stored on servers of Google LLC (United States). It is kept until you delete your account.</li>
+    <li>If you do not want this transfer, use the app without signing in. Only Grow together &amp; backup will be unavailable; everything else keeps working.</li>
+    <li>Processors and partners: Google LLC — generating AI answers (Firebase AI Logic and the Gemini API), app usage analytics (Google Analytics for Firebase), app check and remote settings (Firebase App Check and Remote Config), rewarded ads (Google AdMob) and subscription payments (Google Play Billing)</li>
+    <li>International transfer: when you use these features, photos and questions sent to the AI, app usage data and information from watching ads are sent over the internet to and processed on servers of Google LLC (United States) and in countries where Google has facilities. Retention is as described in section 6.</li>
+    <li>If you do not want this: the AI features and ads send nothing unless you use them (picking symptoms yourself and searching the guide by name always work), and app usage data is not sent once you turn off Settings › Share app usage.</li>
+  </ul>
 
-  <h2>7. Changes to this policy</h2>
+  <h2 id="delete">8. Your rights and account deletion</h2>
+  <ul>
+    <li>In the app, at any time: sign out or delete your account (which deletes your server data) with the account button at the top right of Settings, turn off automatic backup in Settings › Backup &amp; restore, and change the name or type of your shared place, leave or delete it in Settings › Grow together.</li>
+    <li>By email: you can ask to see, correct, delete or stop the processing of your information, even after deleting the app. Send the request from the email address of the Google account you signed in with, and we will handle it without delay (within 10 days at the latest) after checking it.</li>
+    <li>AI, ads, usage data and subscriptions: you can turn off Settings › Share app usage, and reset or delete the advertising ID in your phone's settings. Cancel a subscription in the Play Store › Payments &amp; subscriptions (Settings › Pureut Plus in the app takes you there).</li>
+  </ul>
+
+  <h2>9. How we keep your information safe</h2>
+  <ul>
+    <li>Everything sent to and from the server is encrypted (HTTPS).</li>
+    <li>Server security rules make sure only you, when signed in, can read and delete your information. Shared place information can only be read by the people in that place, and an invite only by people who know its code.</li>
+    <li>We do not open your server data unless it is truly necessary, for example to handle your request.</li>
+    <li>AI requests are accepted only from Pureut that passes the Play Integrity check (Firebase App Check).</li>
+  </ul>
+
+  <h2>10. Children's privacy</h2>
+  <p>The app is not directed at children. Children under 14 (or the age set by your local law) can't use sign-in (Grow together &amp; backup), and the app says so on screen. Ads are shown only when you tap to watch one, and never personalized.</p>
+
+  <h2>11. Changes to this policy</h2>
   <p>If a new feature changes what information the app handles (for example, sharing plants with other people), we will update this policy first and post the changes and the new effective date on this page.</p>
 
-  <h2>8. Contact</h2>
-  <p>For privacy questions, please contact:</p>
+  <h2>12. Privacy officer and contact</h2>
+  <p>For privacy questions or requests, please contact:</p>
   <ul>
-    <li>Developer: Sodam Sky Labs</li>
+    <li>Privacy officer: Sodam Sky Labs (developer)</li>
     <li>Email: <a href="mailto:sodamskylabs@gmail.com">sodamskylabs@gmail.com</a></li>
   </ul>
 </main>
