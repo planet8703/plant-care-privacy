@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy di Puroot</title>
+<!-- 앱 데이터(src/data/privacyPolicy.it.ts)로 만든 페이지. 손으로 고치지 말고 데이터를 고친 뒤 npm run privacy:html -->
+<style>
+  :root { --bg: #ffffff; --fg: #1b1f1c; --muted: #5b665e; --accent: #2e7d32; --line: #e3e8e4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121512; --fg: #e8ece9; --muted: #a3ada6; --accent: #81c784; --line: #2a302b; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--accent); }
+  p, li { margin: 6px 0; }
+  ul { padding-left: 20px; }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+  th { white-space: nowrap; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🌿 Informativa sulla privacy di Puroot</h1>
+  <p class="muted">Data di entrata in vigore: 13 dicembre 2026</p>
+
+  <p>Sodam Sky Labs (“noi”) sviluppa e fornisce l’app per la cura delle piante Puroot (푸릇, “l’app”). La presente informativa spiega quali informazioni tratta l’app e dove vengono conservate.</p>
+
+  <h2>1. Dati personali che raccogliamo</h2>
+  <p>Può usare l’app senza registrarsi. Anche senza accesso, l’app tratta le informazioni necessarie per le funzioni di IA, la pubblicità, i dati di utilizzo dell’app e i pagamenti descritti nella sezione 2.</p>
+  <p>Solo se accede con un account Google per usare “Coltivare insieme e backup” trattiamo le informazioni indicate di seguito.</p>
+  <ul>
+    <li>Informazioni dell’account Google: nome, indirizzo e-mail, link della foto del profilo e ID dell’account (ricevuti da Google al momento dell’accesso)</li>
+    <li>Coltivare insieme (luogo condiviso): il nome e il tipo (casa, ufficio o gruppo) del luogo condiviso, l’elenco dei membri (ID degli account), il nome di ciascuna persona nel luogo, i nomi, gli intervalli di annaffiatura e concimazione, le foto di copertina (una foto ridimensionata in modo che il lato lungo misuri 1024 pixel) e i registri di cura delle piante coltivate insieme, con chi li ha registrati e quando, e i codici di invito con la data di creazione e il numero di utilizzi. Le persone dello stesso luogo possono vedere queste informazioni, e chi riceve un codice di invito può vedere il nome e il tipo del luogo e il nome di chi invita prima di unirsi</li>
+    <li>Notifiche delle novità di Coltivare insieme: finché fa parte di un luogo condiviso, l’indirizzo di notifica di questo dispositivo (token push), usato per avvisare questo dispositivo quando un’altra persona registra una cura. Le altre persone non possono vederlo</li>
+    <li>Backup dei registri di cura (Puroot Plus — backup automatico dell’account): nomi e soprannomi delle piante, intervalli di annaffiatura e concimazione, registri di cura e di stato, note e impostazioni dell’app. Con Puroot Plus e il backup automatico attivo, viene caricato quando cambia (al massimo ogni 30 minuti)</li>
+    <li>Foto di copertina delle piante: una foto di copertina per pianta (ridimensionata in modo che il lato lungo misuri 1024 pixel). Viene caricata solo quando la foto di copertina cambia; le foto dell’album e dei registri di stato non vengono mai caricate</li>
+    <li>Riepilogo del backup: quando è stato eseguito, la versione dell’app e il numero di piante e di registri</li>
+  </ul>
+  <p>Finalità: identificare l’utente che ha effettuato l’accesso, Coltivare insieme (prendersi cura delle stesse piante con familiari, colleghi o altre persone), ed eseguire il backup dei registri di cura e delle foto di copertina delle piante e ripristinarli su un nuovo dispositivo.</p>
+  <p>Le funzioni di IA, la pubblicità, i dati di utilizzo dell’app e i pagamenti, che funzionano con o senza accesso, sono descritti nella sezione 2. L’app non utilizza dati di posizione (GPS).</p>
+
+  <h2>2. Funzioni di IA, pubblicità, dati di utilizzo dell’app e pagamenti</h2>
+  <p>Con o senza accesso, l’app tratta le informazioni indicate di seguito quando Lei usa queste funzioni o l’app.</p>
+  <ul>
+    <li>Controllo foto con IA e identificazione delle piante con IA: le foto che Lei sceglie (ridotte a un JPEG il cui lato lungo misura 1000 pixel — le informazioni contenute nella foto, come il luogo di scatto, vengono rimosse) e il testo della domanda (per un controllo, il nome e il nome scientifico della pianta — esattamente come digitato, se ha digitato Lei il nome — e il mese in corso). Soprannomi, registri di cura e note non vengono inviati. Vengono inviati solo quando Lei tocca un pulsante per chiedere all’IA, e l’app chiede il suo consenso la prima volta. Non conserviamo mai le foto sul nostro server. Quando controlla una delle sue piante, una delle foto e il riepilogo di una riga scritto dall’IA vengono salvati nella cronologia di quella pianta sul suo dispositivo e, se avvia un trattamento a partire dal risultato, anche ciò che l’IA ha scritto (cause probabili, interventi e cose da verificare) viene salvato in quella scheda della clinica (il tutto è incluso nel backup automatico insieme agli altri registri, se lo usa). Il testo del risultato (il riepilogo, le cause e gli interventi scritti dall’IA) viene inoltre conservato nella “Cronologia controlli IA” della clinica sul suo dispositivo — gli ultimi 30, anche per una pianta che non è sua (in tal caso si conserva solo il testo, non le foto) — perché possa rileggerlo. Allo stesso modo, l’identificazione con IA conserva la foto usata (una copia ridotta) e i candidati proposti dall’IA nella “Cronologia identificazioni” sul suo dispositivo — gli ultimi 30. Queste cronologie non vengono mai inviate al nostro server, non sono incluse nei backup di Puroot (backup dell’account o file di backup) e ogni voce può essere eliminata.</li>
+    <li>Dati di utilizzo dell’app (analisi): dati di utilizzo come la data della prima apertura dell’app, il tempo di utilizzo e le schermate visualizzate; tipo di dispositivo, sistema operativo, versione dell’app, Paese e lingua; e un numero creato per ogni installazione (ID istanza dell’app). L’ID pubblicità non viene usato per l’analisi, e nomi, indirizzi e-mail, registri delle piante e foto non vengono mai inviati. Può disattivare questa funzione in Impostazioni › Condividi l’uso dell’app. Nello Spazio economico europeo (UE, Islanda, Liechtenstein e Norvegia), nel Regno Unito e in Svizzera è disattivata fin dall’inizio e i dati vengono inviati solo se Lei la attiva.</li>
+    <li>Pubblicità: un annuncio viene caricato solo quando Lei tocca “Guarda un annuncio per altri 3” (controllo con IA) o “Guarda un annuncio per 1 identificazione” (identificazione con IA) dopo aver esaurito l’IA gratuita. Google AdMob, che mostra l’annuncio, tratta allora identificativi del dispositivo come l’ID pubblicità e l’ID set di app, il suo indirizzo IP (che può essere usato per stimare la sua posizione approssimativa), ciò che ha visto e toccato, e informazioni sulle prestazioni dell’app e degli annunci. Non richiediamo annunci personalizzati. Nello Spazio economico europeo, nel Regno Unito e in Svizzera, il modulo di consenso di Google chiede il suo consenso prima del caricamento del primo annuncio, e può modificare la scelta in qualsiasi momento in “Scelte sulla privacy degli annunci”, sotto Impostazioni › Condividi l’uso dell’app.</li>
+    <li>Pagamenti (Puroot Plus): i pagamenti sono gestiti da Google Play, e non riceviamo mai dati di pagamento come i numeri di carta. L’app ottiene lo stato dell’abbonamento (prodotto e conferma di acquisto) da Google Play e lo verifica solo sul suo dispositivo; non viene inviato al nostro server.</li>
+    <li>Verifica dell’app e impostazioni remote: per confermare che le richieste all’IA provengano da Puroot installata dal Play Store, l’app invia il risultato di Google Play Integrity e, per ricevere impostazioni dell’app come il nome del modello di IA, invia il numero di installazione (ID di installazione Firebase), il Paese, la lingua e la versione del sistema operativo a Google (Firebase).</li>
+  </ul>
+  <p>Finalità: trovare il nome delle piante e controllarne la salute dalle foto, migliorare l’app e individuare gli errori (dati di utilizzo), annunci con premio che offrono ulteriori utilizzi gratuiti dell’IA, verifica degli abbonamenti Puroot Plus e prevenzione degli abusi dell’app.</p>
+
+  <h2>3. Informazioni conservate sul suo dispositivo</h2>
+  <p>Ciò che Lei inserisce usando l’app viene conservato sul suo dispositivo (nello spazio di archiviazione privato dell’app). Se non effettua l’accesso, non lascia mai il dispositivo; se accede e usa il backup, tutto tranne le foto dell’album e dei registri di stato viene conservato anche sul server, come descritto nella sezione 1.</p>
+  <ul>
+    <li>Nomi delle piante, intervalli di annaffiatura e concimazione, orari dei promemoria, condizioni di coltivazione e note</li>
+    <li>Cronologia di annaffiature e concimazioni, registrazioni dello stato delle piante</li>
+    <li>Foto delle piante che Lei scatta o sceglie (conservate come copie nella cartella dell’app)</li>
+  </ul>
+  <p>Se elimina l’app, queste informazioni vengono cancellate dal suo dispositivo.</p>
+  <p>Se il backup del dispositivo è attivo, il sistema operativo del telefono può includere i dati dell’app in un backup sul suo account personale (Android: backup dell’account Google; iPhone: backup di iCloud). Tale backup è gestito dal sistema operativo del telefono e noi non possiamo vederlo. Reinstallando l’app con lo stesso account, le sue registrazioni potrebbero essere ripristinate. Può disattivare il backup del dispositivo nelle impostazioni del telefono.</p>
+  <p>Le foto dell’album e dei registri di stato non vengono mai caricate sul server, anche dopo l’accesso (le foto di copertina delle piante vengono salvate come descritto nella sezione 1).</p>
+  <p>I risultati dei controlli con IA (una delle foto, ciò che l’IA ha scritto e il nome del modello), la “Cronologia controlli IA” della clinica (gli ultimi 30), il numero di utilizzi dell’IA del giorno e lo stato dell’abbonamento Puroot Plus sono anch’essi conservati sul suo dispositivo. Le misurazioni della luce (luminosità misurata, luogo, nota sulla posizione, meteo, tipo di luce e dettagli della lampada per piante) sono conservate anch’esse sul suo dispositivo e incluse nei backup (file di backup e backup automatico dell’account). Il sensore di luce del telefono usato a questo scopo non richiede alcuna autorizzazione, e le misurazioni non vengono inviate separatamente allo sviluppatore.</p>
+
+  <h2>4. Autorizzazioni utilizzate dall’app</h2>
+  <table>
+    <tr><th>Autorizzazione</th><th>Utilizzo</th></tr>
+    <tr><td>Fotocamera</td><td>Solo quando Lei scatta una foto di una pianta. Le foto restano sul suo dispositivo e vengono inviate, ridotte, solo quando chiede all’IA come descritto nella sezione 2.</td></tr>
+    <tr><td>Selettore di foto</td><td>Per scegliere foto di piante dalla galleria con il selettore di foto di sistema. All’app vengono passate solo le foto che Lei sceglie; l’app non legge l’intera galleria. L’app legge la data di scatto di ogni foto per ordinarle per data e non utilizza dati di posizione.</td></tr>
+    <tr><td>Foto / archiviazione (salvataggio)</td><td>Per salvare nella galleria immagini delle schede delle piante o foto dall’album di una pianta. Su Android 12 e versioni precedenti, l’app può chiedere l’autorizzazione di scrittura nell’archivio.</td></tr>
+    <tr><td>Notifiche</td><td>Per i promemoria dei giorni di annaffiatura e concimazione. I promemoria sono programmati sul suo dispositivo e non passano mai da un server esterno.</td></tr>
+    <tr><td>ID pubblicità</td><td>Letto dall’SDK pubblicitario quando Lei guarda un annuncio con premio. Può reimpostarlo o eliminarlo nelle Impostazioni del telefono › Privacy (o Google) › Annunci.</td></tr>
+    <tr><td>Pagamenti (Fatturazione Google Play)</td><td>Acquisto di un abbonamento Puroot Plus e verifica del suo stato.</td></tr>
+  </table>
+  <p>Può disattivare le autorizzazioni in qualsiasi momento nelle Impostazioni del telefono › App › Puroot › Autorizzazioni. Tutto il resto continua a funzionare anche senza di esse.</p>
+
+  <h2>5. Informazioni che Lei esporta</h2>
+  <ul>
+    <li>File di backup: toccando “Crea file” si crea un file con le sue piante, la cronologia, le foto e le impostazioni dell’app (mesi di inizio delle stagioni, punti esposti alla pioggia, viaggi e simili), che viene consegnato all’app da Lei scelta (ad esempio Google Drive o un’app di messaggistica).</li>
+    <li>Condivisione di una scheda della pianta: toccando “Condividi”, l’immagine della scheda viene consegnata all’app da Lei scelta.</li>
+    <li>Tabella dei registri (CSV): toccando “Esporta registri (CSV)”, un file con i registri di cura e di stato viene consegnato all’app da Lei scelta.</li>
+    <li>Ricerca di negozi e sulla mappa: nel Negozio di piante, il pulsante di un negozio apre un servizio di acquisti con il nome della pianta come termine di ricerca, e il pulsante “Vivai vicini” cerca vivai in un servizio di mappe. I servizi che si aprono dipendono dal Paese impostato sul dispositivo (in Corea del Sud: Naver Shopping, Coupang e Naver Map; altrove: Google Shopping, Amazon e Google Maps). Viene trasmesso solo il termine di ricerca, e il servizio che si apre applica la propria informativa sulla privacy.</li>
+    <li>Chiedere alla propria app di IA e Google Immagini: l’app consegna il testo della domanda all’app da Lei scelta (ad esempio ChatGPT, Gemini o Claude), oppure apre una ricerca su Google Immagini per il nome di una pianta trovato dall’IA. Viene trasmesso solo quel testo o termine di ricerca, ed è Lei ad allegare eventuali foto.</li>
+  </ul>
+  <p>I file esportati sono soggetti all’informativa sulla privacy dell’app o del servizio scelto. Noi non li riceviamo né li vediamo mai.</p>
+
+  <h2>6. Conservazione e cancellazione</h2>
+  <ul>
+    <li>Le informazioni dell’account Google e i backup dei registri sono conservati fino all’eliminazione dell’account. Toccando il pulsante dell’account in alto a destra in Impostazioni › Elimina account, i suoi dati sul server vengono cancellati immediatamente (per Coltivare insieme, vedere sotto).</li>
+    <li>Finché dispone di Puroot Plus, vengono conservati solo i 30 backup più recenti (uno al giorno); quelli più vecchi vengono cancellati automaticamente quando viene caricato un nuovo backup, insieme alle foto di copertina non più utilizzate da alcun backup rimasto.</li>
+    <li>Quando Puroot Plus termina o se usa il piano gratuito, non vengono caricati nuovi backup. I backup e le foto di copertina rimasti sul server possono essere ripristinati per 30 giorni e poi vengono cancellati automaticamente. Se si abbona di nuovo entro tale periodo, non vengono cancellati.</li>
+    <li>Coltivare insieme: quando lascia un luogo condiviso o ne viene rimosso, viene tolto immediatamente dall’elenco dei membri e il suo nome in quel luogo viene cancellato. Quando la persona che ha creato il luogo lo elimina o elimina il proprio account, tutte le informazioni del luogo vengono cancellate. Un codice di invito non è più utilizzabile 7 giorni dopo la sua creazione e viene cancellato quando si crea un nuovo codice, si interrompe l’invito o si elimina il luogo.</li>
+    <li>I registri delle piante coltivate insieme conservano l’ID dell’account di chi li ha creati e restano nel luogo dopo che quella persona se ne va. L’eliminazione del suo account cancella anche tutti i registri da Lei creati.</li>
+    <li>Le piante che Lei ha aggiunto a un luogo creato da un’altra persona, e le relative foto di copertina, restano piante di quel luogo affinché i suoi membri possano continuare a prendersene cura dopo l’eliminazione del suo account. Conservano gli ID degli account di chi le ha aggiunte e di chi le ha modificate per ultimo, e vengono tutte cancellate quando il creatore del luogo lo elimina.</li>
+    <li>L’indirizzo di notifica (token push) viene cancellato non appena lascia il luogo condiviso, esce dall’account o elimina l’account.</li>
+    <li>Foto e domande inviate all’IA: non le conserviamo. In base alle condizioni dei suoi servizi a pagamento, Google non le utilizza per migliorare i propri prodotti né per addestrare l’IA, e le registra solo per un periodo limitato per prevenire usi vietati e adempiere agli obblighi di legge.</li>
+    <li>I dati di utilizzo dell’app sono conservati in Google Analytics per 2 mesi e poi cancellati automaticamente.</li>
+    <li>Le informazioni relative alla visione degli annunci e le informazioni di pagamento sono conservate secondo le informative sulla privacy di Google (AdMob e Google Play).</li>
+    <li>L’uscita dall’account o l’eliminazione dell’app non cancellano i suoi dati sul server. Può chiedere l’eliminazione dell’account via e-mail anche senza l’app (sezione 8).</li>
+  </ul>
+
+  <h2>7. Responsabili del trattamento e trasferimenti internazionali</h2>
+  <p>Non vendiamo né cediamo i suoi dati personali a nessuno. L’unica eccezione è che, con Coltivare insieme, le informazioni del luogo condiviso descritte nella sezione 1 sono visibili alle persone del luogo che Lei crea o a cui si unisce. L’accesso e l’archiviazione sul server sono affidati alla società indicata di seguito.</p>
+  <ul>
+    <li>Responsabile del trattamento: Google LLC (Firebase) — accesso (Firebase Authentication), archiviazione dei luoghi condivisi e dei backup (Cloud Firestore, Seul asia-northeast3) e invio delle notifiche delle novità di Coltivare insieme (Cloud Functions e Firebase Cloud Messaging)</li>
+    <li>Trasferimento internazionale: al momento dell’accesso, le informazioni dell’account Google (nome, indirizzo e-mail, link della foto del profilo e ID dell’account) vengono inviate via internet a server di Google LLC (Stati Uniti), dove vengono trattate e conservate. Sono conservate fino all’eliminazione dell’account.</li>
+    <li>Se non desidera questo trasferimento, usi l’app senza effettuare l’accesso. Non sarà disponibile solo Coltivare insieme e backup; tutto il resto continua a funzionare.</li>
+    <li>Responsabili del trattamento e partner: Google LLC — generazione delle risposte dell’IA (servizio di IA generativa di Firebase AI Logic), analisi dell’utilizzo dell’app (Google Analytics for Firebase), verifica dell’app e impostazioni remote (Firebase App Check e Remote Config), annunci con premio (Google AdMob) e pagamento degli abbonamenti (Fatturazione Google Play)</li>
+    <li>Trasferimento internazionale: quando Lei usa queste funzioni, le foto e le domande inviate all’IA, i dati di utilizzo dell’app e le informazioni relative alla visione degli annunci vengono inviati via internet a server di Google LLC (Stati Uniti) e dei Paesi in cui Google dispone di strutture, dove vengono trattati. La conservazione è descritta nella sezione 6.</li>
+    <li>Se non lo desidera: le funzioni di IA e la pubblicità non inviano nulla se non le usa (“Scegli tu i sintomi” e “Cerca nella guida per nome” funzionano sempre), e i dati di utilizzo dell’app non vengono più inviati non appena disattiva Impostazioni › Condividi l’uso dell’app.</li>
+  </ul>
+
+  <h2 id="delete">8. I suoi diritti ed eliminazione dell’account</h2>
+  <ul>
+    <li>Nell’app, in qualsiasi momento: uscire dall’account o eliminarlo (il che cancella i suoi dati sul server) con il pulsante dell’account in alto a destra in Impostazioni; disattivare il backup automatico in Impostazioni › Backup e ripristino; e cambiare il nome o il tipo del luogo condiviso, lasciarlo o eliminarlo in Impostazioni › Coltivare insieme.</li>
+    <li>Via e-mail: può chiedere di accedere alle sue informazioni, rettificarle o cancellarle, o di interromperne il trattamento, anche dopo aver eliminato l’app. Invii la richiesta dall’indirizzo e-mail dell’account Google con cui ha effettuato l’accesso; la tratteremo senza ritardo (al più tardi entro 10 giorni) dopo averla verificata.</li>
+    <li>IA, pubblicità, dati di utilizzo e abbonamenti: può disattivare Impostazioni › Condividi l’uso dell’app, e reimpostare o eliminare l’ID pubblicità nelle impostazioni del telefono. Per annullare un abbonamento, vada su Play Store › Pagamenti e abbonamenti (Impostazioni › Puroot Plus nell’app porta lì).</li>
+  </ul>
+
+  <h2>9. Sicurezza delle sue informazioni</h2>
+  <ul>
+    <li>Tutto ciò che viene scambiato con il server è cifrato (HTTPS).</li>
+    <li>Le regole di sicurezza del server garantiscono che solo Lei, dopo l’accesso, possa leggere e cancellare le sue informazioni. Le informazioni di un luogo condiviso possono essere lette solo dalle persone di quel luogo, e un invito solo da chi ne conosce il codice.</li>
+    <li>Non apriamo i suoi dati sul server se non quando è davvero necessario, ad esempio per gestire una sua richiesta.</li>
+    <li>Le richieste all’IA sono accettate solo da Puroot che supera la verifica Play Integrity (Firebase App Check).</li>
+  </ul>
+
+  <h2>10. Privacy dei minori</h2>
+  <p>L’app non è rivolta ai minori. I minori di 14 anni (minori di 16 anni nello Spazio economico europeo, nel Regno Unito e in Svizzera, e minori di 18 anni in Sudafrica) non possono usare l’accesso (Coltivare insieme e backup), e l’app lo indica sullo schermo. Gli annunci vengono mostrati solo quando Lei tocca per guardarne uno, e non sono mai personalizzati.</p>
+
+  <h2>11. Modifiche alla presente informativa</h2>
+  <p>Se una nuova funzione modifica le informazioni trattate dall’app (ad esempio la condivisione delle piante con altre persone), aggiorneremo prima la presente informativa e pubblicheremo su questa pagina le modifiche e la nuova data di entrata in vigore.</p>
+
+  <h2>12. Utenti nel SEE, nel Regno Unito e in Svizzera</h2>
+  <p>Se usa l’app nello Spazio economico europeo (UE, Islanda, Liechtenstein e Norvegia), nel Regno Unito o in Svizzera, si applica inoltre quanto segue ai sensi del GDPR (compresi il GDPR del Regno Unito e la legge federale svizzera sulla protezione dei dati).</p>
+  <ul>
+    <li>Titolare del trattamento: Sodam Sky Labs (sviluppatore individuale con sede nella Repubblica di Corea), e-mail <a href="mailto:sodamskylabs@gmail.com">sodamskylabs@gmail.com</a></li>
+    <li>Basi giuridiche: l’accesso, il backup, Coltivare insieme e Puroot Plus sono trattati per fornire il servizio da Lei richiesto (art. 6, par. 1, lett. b); il controllo foto e l’identificazione delle piante con IA (consenso chiesto la prima volta), i dati di utilizzo dell’app (solo se li attiva) e la pubblicità (modulo di consenso di Google) sono trattati con il suo consenso (art. 6, par. 1, lett. a); la prevenzione degli abusi dell’app (App Check) e la sicurezza si basano sul legittimo interesse (art. 6, par. 1, lett. f).</li>
+    <li>I suoi diritti: può chiedere l’accesso, la rettifica, la cancellazione, la limitazione del trattamento o la portabilità delle sue informazioni (compresa l’esportazione di un file di backup) e opporsi al loro trattamento, e può revocare il consenso in qualsiasi momento (senza pregiudicare la liceità del trattamento effettuato prima della revoca). La sezione 8 spiega come farlo nell’app; alle richieste via e-mail rispondiamo entro un mese.</li>
+    <li>Reclami: può proporre reclamo all’autorità di protezione dei dati del luogo in cui risiede (ad esempio, in Italia, il Garante per la protezione dei dati personali; nel Regno Unito, l’ICO; in Svizzera, l’IFPDT (FDPIC)).</li>
+    <li>Trasferimenti internazionali: la Repubblica di Corea, dove ha sede lo sviluppatore, è riconosciuta dall’UE e dal Regno Unito come Paese che garantisce un livello adeguato di protezione dei dati. Le informazioni inviate a Google sono trasferite con le garanzie di Google, come il quadro UE-USA per la protezione dei dati personali (Data Privacy Framework) e le clausole contrattuali tipo.</li>
+    <li>Decisioni automatizzate: i controlli e l’identificazione delle piante con IA sono solo suggerimenti sulle piante; l’app non prende decisioni automatizzate che producano effetti giuridici o incidano in modo analogo significativamente su di Lei.</li>
+  </ul>
+
+  <h2>13. Responsabile della protezione dei dati e contatti</h2>
+  <p>Per domande o richieste sulla privacy, ci contatti:</p>
+  <ul>
+    <li>Responsabile della protezione dei dati: Sodam Sky Labs (sviluppatore)</li>
+    <li>E-mail: <a href="mailto:sodamskylabs@gmail.com">sodamskylabs@gmail.com</a></li>
+  </ul>
+</main>
+</body>
+</html>
